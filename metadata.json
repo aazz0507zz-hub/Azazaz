@@ -1,0 +1,6 @@
+{
+  "name": "Hail Climate Copilot",
+  "description": "منصة ذكاء القرار المناخي لمنطقة حائل لمساندة اتخاذ القرار الحضري والبيئي في منطقة حائل باستخدام الذكاء الاصطناعي والاستشعار عن بعد ومراقبة جودة الهواء والغطاء النباتي ومبادرة إعادة تأهيل عقدة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
